@@ -4,19 +4,36 @@ USC Computer Science - Analysis of Algorithms Course
 
 ## Course Information
 
+**Semester:** 2025 Fall
 **Textbook:** Algorithm Design by Jon Kleinberg and Eva Tardos
-**Programming Language:** Python
-**Semester:** [Add your semester]
 
 ## Repository Structure
 
+The repository is organized by textbook chapters:
+
 ```
-├── assignments/          # Homework and programming assignments
-├── notes/               # Course notes and algorithm implementations
-├── practice/            # Practice problems and solutions
-├── textbook/            # Code implementations from textbook
-└── tests/               # Unit tests for implementations
+├── chapter-01-introduction/          # Introduction and stable matching
+├── chapter-02-basics/                # Algorithm analysis basics
+├── chapter-03-graphs/                # Graph algorithms (BFS, DFS)
+├── chapter-04-greedy/                # Greedy algorithms
+├── chapter-05-divide-and-conquer/    # Divide and conquer
+├── chapter-06-dynamic-programming/   # Dynamic programming
+├── chapter-07-network-flow/          # Network flow algorithms
+├── chapter-08-intractability/        # NP and NP-completeness
+├── chapter-09-pspace/                # PSPACE complexity
+├── chapter-10-extending-limits/      # Extending tractability
+├── chapter-11-approximation/         # Approximation algorithms
+├── chapter-12-local-search/          # Local search
+├── chapter-13-randomized/            # Randomized algorithms
+└── code/                             # Shared code and utilities
 ```
+
+Each chapter directory contains:
+
+- `README.md` - Chapter overview and topics
+- `notes/` - Personal notes and concept explanations
+- `problems/` - Practice problems with solutions
+- `implementations/` - Algorithm implementations from textbook
 
 ## Topics Covered
 
@@ -38,6 +55,7 @@ USC Computer Science - Analysis of Algorithms Course
 ## Usage
 
 Each algorithm implementation includes:
+
 - Clear documentation
 - Time and space complexity analysis
 - Test cases
